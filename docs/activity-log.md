@@ -39,3 +39,4 @@
 - 2026-11-25T09:42:47Z | Improve README readability
 - 2026-11-25T09:42:47Z | Document known limitations
 - 2026-11-25T09:42:47Z | Add example commands block
+- 2026-11-25T09:42:47Z | Create contributing code of conduct pointer
