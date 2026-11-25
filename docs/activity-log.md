@@ -12,3 +12,4 @@
 - 2026-11-25T09:42:46Z | Document environment variables
 - 2026-11-25T09:42:46Z | Add troubleshooting section to docs
 - 2026-11-25T09:42:47Z | Update changelog with recent changes
+- 2026-11-25T09:42:47Z | Improve README formatting and structure
