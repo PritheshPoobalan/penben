@@ -1,0 +1,53 @@
+Example terminal session for PenBen Tool Of Everything
+======================================================
+
+Clone the repository:
+
+    $ git clone https://github.com/PritheshPoobalan/PenBen-Tool-Of-Everything.git
+    $ cd PenBen-Tool-Of-Everything
+
+Install dependencies on Linux:
+
+    $ sudo apt install python3 python3-pip
+    $ sudo apt install curl git sudo apt-transport-https gnome-terminal
+    $ pip install requests pygame psutil
+
+Run the Python CLI version:
+
+    $ sudo python3 penbentool.py
+
+Sample menu interaction:
+
+    PenBen Tool Of Everything!
+    1. Read a file
+    2. Write to a file
+    3. Get Public IP
+    4. Check Internet Connectivity
+    5. Get System Info
+    6. Drive Management
+    7. Apps Management
+    8. Install Apps
+    9. Install Games
+    10. Pygame Tests
+    11. Uninstall Games
+    12. Send Rickroll
+    13. Pranks
+    14. Run PrHacktool
+    15. ALHck Menu
+    16. Setup Tools (Clone and Install)
+    17. Exit
+    Enter your choice: 3
+    Your public IP address is: 203.0.113.45
+
+    PenBen Tool Of Everything!
+    ...
+    Enter your choice: 17
+    Exiting...
+
+Run the shell version:
+
+    $ sudo bash ./penbentoolofeverything.sh
+
+Run the GUI version:
+
+    $ sudo python3 penbentoolgui.py

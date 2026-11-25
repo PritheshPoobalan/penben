@@ -1,3 +1,15 @@
+"""PenBen Tool Of Everything - Python command-line version.
+
+A menu-driven system utility toolkit for Linux. Features include file
+read/write, public IP lookup, internet connectivity check, system
+information, drive management, application management, simulated game
+install/uninstall, simulated Rickroll email, simulated pranks, PrHacktool
+and ALHack menu integration, and cloning of third-party repositories.
+
+Several functions run commands with sudo or root privileges. Review the
+source code before running this tool and only run it on systems you own
+or are authorized to administer.
+"""
 import os
 import subprocess
 import sys
@@ -197,18 +209,21 @@ def install_apps():
         subprocess.run(['brew', 'install', app], check=True)
 
 # Install games
+# NOTE: This is a simulated placeholder. No game is actually installed.
 def install_games():
     """Simulates installing a game."""
     game = input("Enter the name of the game to install: ")
     print(f"Installing {game}... (Simulated)")
 
 # Uninstall games
+# NOTE: This is a simulated placeholder. No game is actually uninstalled.
 def uninstall_games():
     """Simulates uninstalling a game."""
     game = input("Enter the name of the game to uninstall: ")
     print(f"Uninstalling {game}... (Simulated)")
 
 # Send Rickroll
+# NOTE: This is a simulated placeholder. No email is actually sent.
 def send_rickroll():
     """Sends a Rickroll via email (mock)."""
     email = input("Enter the recipient's email: ")
@@ -217,6 +232,7 @@ def send_rickroll():
     print(f"Sending Rickroll to {email}... (Simulated)")
 
 # Pranks
+# NOTE: This is a simulated placeholder. No prank is actually performed.
 def pranks():
     """Simulate pranks."""
     print("Pranking... (Simulated)")
