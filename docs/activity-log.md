@@ -59,3 +59,4 @@
 - 2026-11-25T09:42:47Z | Add code comments for algorithms
 - 2026-11-25T09:42:47Z | Create example deployment config
 - 2026-11-25T09:42:47Z | Document maintenance procedures
+- 2026-11-25T09:42:47Z | Add inline comments for async flows
