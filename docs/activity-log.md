@@ -18,3 +18,4 @@
 - 2026-11-25T09:42:47Z | Add code comments for error handling blocks
 - 2026-11-25T09:42:47Z | Create example input file
 - 2026-11-25T09:42:47Z | Document build and test steps
+- 2026-11-25T09:42:47Z | Add inline comments for complex logic
