@@ -1,0 +1,9 @@
+Sample target file for PenBen Tool Of Everything.
+
+Use this file to try the Read a file and Write to a file options:
+
+1. Run the tool: sudo python3 penbentool.py
+2. Choose option 1 (Read a file) and enter the full path to this file.
+3. Choose option 2 (Write to a file) and enter a path and some content to write.
+
+This file is safe to modify or delete.

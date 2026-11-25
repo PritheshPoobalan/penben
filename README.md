@@ -73,8 +73,8 @@ Run each file with the interpreter that matches its contents, not its file exten
 ## Additional documentation
 
 - docs/USAGE.md — how to run each file in detail
-- docs/FILE-GUIDE.md — inventory of every file in the repository
-- docs/SECURITY-NOTES.md — safety information before running the scripts
+- docs/SCRIPTS.md — detailed reference of every script
+- docs/SAFETY.md — safety information before running the scripts
 
 ## Disclaimer
 

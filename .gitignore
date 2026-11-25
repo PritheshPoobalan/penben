@@ -26,22 +26,21 @@ ENV/
 env/
 .venv/
 
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
 # Operating system
 .DS_Store
 Thumbs.db
-
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
 
 # Local environment and secrets
 .env
 *.local
 
-# Logs
+# Project-specific
 *.log
-
-# Python version file
-.python-version
+.penben_drive_keys.json
