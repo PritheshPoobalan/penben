@@ -293,7 +293,7 @@ def main():
         elif choice == "9":
             install_games()
         elif choice == "10":
-            pranks()
+            print("Running Pygame tests...")
         elif choice == "11":
             uninstall_games()
         elif choice == "12":
