@@ -49,3 +49,4 @@
 - 2026-11-25T09:42:47Z | Document performance considerations
 - 2026-11-25T09:42:47Z | Add inline comments for type conversions
 - 2026-11-25T09:42:47Z | Document contribution workflow
+- 2026-11-25T09:42:47Z | Add example environment setup
