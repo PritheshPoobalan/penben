@@ -64,3 +64,4 @@
 - 2026-11-25T09:42:47Z | Document logging configuration
 - 2026-11-25T09:42:47Z | Add example monitoring setup
 - 2026-11-25T09:42:47Z | Add comments for event handlers
+- 2026-11-25T09:42:47Z | Document backup and restore steps
