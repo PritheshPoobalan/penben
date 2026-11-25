@@ -1,97 +1,87 @@
-# PenBen Tool of Everything
+PenBen Tool Of Everything
+=========================
 
-PenBen Tool of Everything is a menu-driven system utility toolkit for Linux (with a Bash port). It bundles common administration and troubleshooting tasks in one interactive menu: file read/write, public IP lookup, internet connectivity check, system information, drive and application management, simulated games and pranks, and optional cloning of external security tooling repositories.
+PenBen Tool Of Everything is a menu-driven system utility toolkit for Linux
+and Windows. It provides common system administration and maintenance tasks
+in a single program: read and write files, check your public IP address,
+test internet connectivity, view system information, list disk drives and
+installed applications, install applications, and clone third-party security
+tool repositories.
 
-## Features
+The repository contains a Python command-line version, a Bash shell version,
+and Tkinter-based graphical versions (including beta builds and a Windows
+build). All versions share the same core features.
 
-- Read from a file or write content to a file
-- Get your public IP address (via api.ipify.org)
+Features
+--------
+- Read the contents of a file
+- Write content to a file
+- Fetch your public IP address
 - Check internet connectivity
-- Show system information (OS, processor, memory, disk)
-- List disk drives and partitions
-- List installed applications (dpkg on Linux)
+- Display system information (OS, platform, processor, memory, disk)
+- List available disk drives and partitions
+- List installed applications
 - Install applications (apt on Linux, choco on Windows, brew on macOS)
-- Simulated game install and uninstall
-- Simulated Rickroll email
-- Simulated pranks
-- ALHck menu integration
-- Clone external repositories (ALHacking, hackingtool) into ~/pripro_tools
-- Pygame test option
-- Auto-installs missing Python dependencies (requests, pygame, psutil) and system tools
+- Install and uninstall games (simulated placeholders)
+- Send a Rickroll email (simulated placeholder)
+- Pranks (simulated placeholder)
+- Run the PrHacktool menu (Python versions)
+- Run the ALHack menu (cloned from github.com/4lbH4cker/ALHacking)
+- Clone the hackingtool and ALHacking repositories
+- Exit the program
 
-## Files in this repository
-
-- penbentool.py — main Python tool (interactive menu)
-- penbentoolofeverything.sh — Bash port with the same menu features
-- penbentoolofeverything1.py — alternate copy of the main Python tool
-- penbentoolwinver2.py — Windows-focused variant
-- penbentoolgui.py — GUI prototype
-- penbentoolguiverbeta1.py through penbentoolguiverbeta4.py — GUI prototype iterations
-- LICENSE — Apache License 2.0
-- examples/ — sample files and an example session for trying the tool
-
-## Requirements
-
+Requirements
+------------
 Linux:
-- python3, python3-pip
-- curl, git, sudo, apt-transport-https, gnome-terminal
+- Python 3
+- pip
 - Python modules: requests, pygame, psutil
+- System tools: curl, git, sudo, apt-transport-https, gnome-terminal
+- Root or sudo access for system updates and package installation
 
 Windows:
-- Python 3 and the psutil module (the README notes .py files can run on Windows)
-- choco for curl and git
+- Python 3
+- Python modules: requests, pygame, psutil, pyuac (Windows build)
+- curl and git (install with: choco install curl git)
 
-## How to run
+Installation
+------------
+Linux:
+    sudo apt install python3 python3-pip
+    sudo apt install curl git sudo apt-transport-https gnome-terminal
+    pip install requests pygame psutil
 
-Install system dependencies on Linux:
+Windows:
+    choco install curl git
+    pip install requests pygame psutil pyuac
 
-sudo apt install python3 python3-pip curl git sudo apt-transport-https gnome-terminal
+Usage
+-----
+Clone this repository:
+    git clone https://github.com/PritheshPoobalan/PenBen-Tool-Of-Everything.git
+    cd PenBen-Tool-Of-Everything
 
-Install Python dependencies:
+Python CLI version (Linux):
+    sudo python3 penbentool.py
 
-pip install requests pygame psutil
+Python GUI version (Linux):
+    sudo python3 penbentoolgui.py
 
-Run the Python tool:
+Shell version (Linux):
+    sudo bash ./penbentoolofeverything.sh
 
-sudo python3 penbentool.py
+Windows:
+    Run the Windows build (penbentoolwinver2.py) with Python 3, or double-click
+    the compiled .exe.
 
-Or run the Bash port:
+Each version opens a numbered menu. Type the number of the option you want
+and press Enter. Choose the exit option to quit.
 
-sudo bash ./penbentoolofeverything.sh
+See docs/USAGE.md for detailed usage examples and docs/FILES.md for a
+description of every file in this repository.
 
-Replace penbentool.py with another file name (penbentoolofeverything1.py, penbentoolwinver2.py, etc.) to run a different version.
-
-## How to run each file
-
-- penbentool.py — Python script: `sudo python3 penbentool.py`
-- penbentoolofeverything.sh — Bash script: `sudo bash ./penbentoolofeverything.sh`
-- penbentoolofeverything1.py and penbentoolwinver2.py — Python scripts: `sudo python3 <file>`
-- penbentoolgui.py and penbentoolguiverbeta1.py through penbentoolguiverbeta4.py — Python tkinter GUI scripts: `python3 <file>`
-
-Run each file with the interpreter that matches its contents, not its file extension.
-
-## Additional documentation
-
-- docs/USAGE.md — how to run each file in detail
-- docs/SCRIPTS.md — detailed reference of every script
-- docs/SAFETY.md — safety information before running the scripts
-
-## Disclaimer
-
-This tool is for educational and authorized system-administration use only. Several features (games, Rickroll, pranks) are simulated. Only run this on systems you own or have explicit permission to administer. The author is not responsible for misuse or for any damage caused by running the tool.
-
-## License
-
-This project is licensed under the Apache License 2.0. See the LICENSE file for details.
-
-## About the project
-
-PenBen Tool Of Everything is a personal utility toolkit created by Pripro (Pripro Corp). It bundles several small scripts into one menu-driven interface so you can run everyday system checks and maintenance tasks without remembering individual commands.
-
-## Menu reference
-
-When launched, the tool shows a numbered menu. Pick a number and press Enter:
-
+Menu options (Python CLI version)
+---------------------------------
 1. Read a file
 2. Write to a file
 3. Get Public IP
@@ -110,12 +100,38 @@ When launched, the tool shows a numbered menu. Pick a number and press Enter:
 16. Setup Tools (Clone and Install)
 17. Exit
 
-The Bash version has a slightly different numbering (see the script source).
+Safety notice
+-------------
+Several features run commands with sudo or root privileges, modify system
+packages, clone external repositories, and write files to paths you provide.
+Review the source code before running the tool, and only run it on systems
+you own or are authorized to administer.
 
-## Additional safety notes
+License
+-------
+This project is licensed under the terms found in LICENSE.
 
-- Several options run with sudo or root privileges. Review the script source before running.
-- The repository-cloning option downloads third-party repositories from GitHub. You are responsible for trusting and auditing that code.
-- Install-apps and system-update options modify your system packages.
-- Simulated features (games, Rickroll, Pranks) print a message only and do not perform real actions.
-- Only run this on systems you own or have explicit permission to administer.
+Original README content (preserved)
+-----------------------------------
+How to Run .py and .sh
+
+(.py):sudo python3 penbenXXX.py
+XXXX is = to file version deepnding on what version
+
+(.sh):sudo bash ./penbenXXX.sh
+XXXX is = to file version deepnding on what version
+
+(.exe):Windows Exutable : Double-Click On the File
+
+
+(Install Python3) For Linux :
+sudo apt install python3 python3-pip
+sudo apt install curl git sudo apt-transport-https gnome-terminal
+pip install requests pygame psutil
+
+
+(For Windows) :
+choco install curl git
+
+
+(Note:You can basically run .py on Windows But you must install psutil . Try Searching Chatgpt!)
