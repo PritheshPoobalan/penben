@@ -62,3 +62,4 @@
 - 2026-11-25T09:42:47Z | Add inline comments for async flows
 - 2026-11-25T09:42:47Z | Improve documentation consistency
 - 2026-11-25T09:42:47Z | Document logging configuration
+- 2026-11-25T09:42:47Z | Add example monitoring setup
