@@ -1,0 +1,35 @@
+Example usage for the PenBen Tool Of Everything
+
+1. Install requirements on Debian or Ubuntu:
+
+   sudo apt install python3 python3-pip curl git sudo apt-transport-https gnome-terminal
+   pip install requests pygame psutil
+
+2. Run the main command-line tool:
+
+   sudo python3 penbentool.py
+
+   Then choose a menu option, for example 3 to get your public IP address.
+
+3. Run the Bash menu tool:
+
+   sudo bash ./penbentoolofeverything.sh
+
+4. Run a Tkinter GUI prototype:
+
+   python3 penbentoolguiverbeta1.py
+
+5. Install third-party tools (option 16 in penbentool.py):
+
+   This clones HackingTool and ALHacking into ~/pripro_tools. Review those
+   third-party repositories before running anything inside them
+   (see docs/SECURITY-NOTES.md).
+
+6. Run the Windows-oriented variant:
+
+   python3 penbentoolwinver2.py
+
+Notes:
+- penbentoolofeverything.sh is a Bash script; run it with bash.
+- penbentoolgui.py is a Python tkinter script; run it with python3.
+- Several scripts use sudo and modify the system. Run only on systems you administer.
