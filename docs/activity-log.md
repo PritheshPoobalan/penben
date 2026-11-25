@@ -46,3 +46,4 @@
 - 2026-11-25T09:42:47Z | Document integration points
 - 2026-11-25T09:42:47Z | Add code comments for error messages
 - 2026-11-25T09:42:47Z | Create example README snippet
+- 2026-11-25T09:42:47Z | Document performance considerations
