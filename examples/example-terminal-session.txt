@@ -1,0 +1,29 @@
+$ sudo python3 penbentool.py
+Pripro Corp (PenBen)
+Initializing...........
+Updating system and apps...
+System apps updated successfully!
+Initialization complete!
+
+PenBen Tool Of Everything!
+1. Read a file
+2. Write to a file
+3. Get Public IP
+4. Check Internet Connectivity
+5. Get System Info
+6. Drive Management
+7. Apps Management
+8. Install Apps
+9. Install Games
+10. Pygame Tests
+11. Uninstall Games
+12. Send Rickroll
+13. Pranks
+14. Run PrHacktool
+15. ALHck Menu
+16. Setup Tools (Clone and Install)
+17. Exit
+Enter your choice: 3
+Your public IP address is: 203.0.113.7
+Enter your choice: 17
+Exiting...

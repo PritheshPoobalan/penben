@@ -39,3 +39,9 @@ Thumbs.db
 # Local environment and secrets
 .env
 *.local
+
+# Logs
+*.log
+
+# Python version file
+.python-version
