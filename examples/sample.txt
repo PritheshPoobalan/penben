@@ -1,0 +1,7 @@
+PenBen Tool Of Everything - sample file
+
+This is a sample text file for demonstrating the Read a file and Write to a file options of the PenBen Tool.
+
+You can use option 1 (Read a file) to print the contents of this file, and option 2 (Write to a file) to create or overwrite files with your own content.
+
+Always double-check file paths before writing to avoid overwriting important data.
