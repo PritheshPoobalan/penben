@@ -119,3 +119,8 @@ The Bash version has a slightly different numbering (see the script source).
 - Install-apps and system-update options modify your system packages.
 - Simulated features (games, Rickroll, Pranks) print a message only and do not perform real actions.
 - Only run this on systems you own or have explicit permission to administer.
+
+## Documentation update 1
+
+Improved project documentation for PenBen-Tool-Of-Everything (entry 1, 2026-11-25T08:04:04Z).
+- Clarified repository structure and purpose.
