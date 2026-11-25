@@ -5,7 +5,7 @@
 # Update system and install dependencies
 echo "Updating system and installing dependencies..."
 sudo apt update && sudo apt upgrade -y
-sudo apt install -y python3-pip curl git sudo apt-transport-https python3-requests python3-psutil python3-pygame jq jq
+sudo apt install -y python3-pip curl git sudo apt-transport-https python3-requests python3-psutil python3-pygame jq
 
 # Install Python dependencies
 echo "Installing Python dependencies..."
