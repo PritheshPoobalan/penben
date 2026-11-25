@@ -124,3 +124,8 @@ The Bash version has a slightly different numbering (see the script source).
 
 Improved project documentation for PenBen-Tool-Of-Everything (entry 1, 2026-11-25T08:04:04Z).
 - Clarified repository structure and purpose.
+
+## Documentation update 4
+
+Improved project documentation for PenBen-Tool-Of-Everything (entry 4, 2026-11-25T08:04:04Z).
+- Clarified repository structure and purpose.
