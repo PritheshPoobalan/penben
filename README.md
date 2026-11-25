@@ -28,6 +28,7 @@ PenBen Tool of Everything is a menu-driven system utility toolkit for Linux (wit
 - penbentoolgui.py — GUI prototype
 - penbentoolguiverbeta1.py through penbentoolguiverbeta4.py — GUI prototype iterations
 - LICENSE — Apache License 2.0
+- examples/ — sample files and an example session for trying the tool
 
 ## Requirements
 
