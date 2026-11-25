@@ -5,7 +5,7 @@
 # Update system and install dependencies
 echo "Updating system and installing dependencies..."
 sudo apt update && sudo apt upgrade -y
-sudo apt install -y python3-pip curl git sudo apt-transport-https python3-requests python3-psutil python3-pygame
+sudo apt install -y python3-pip curl git sudo apt-transport-https python3-requests python3-psutil python3-pygame jq
 
 # Install Python dependencies
 echo "Installing Python dependencies..."
@@ -35,13 +35,13 @@ write_file() {
 # Function to get public IP
 get_public_ip() {
     echo "Fetching public IP..."
-    curl -s https://api.ipify.org?format=json | jq -r '.ip'
+    curl -s https://api.ipify.org/?format=json | jq -r '.ip'
 }
 
 # Function to check internet connectivity
 check_internet_connectivity() {
     echo "Checking internet connectivity..."
-    if curl -s --head http://www.google.com | grep "200 OK" > /dev/null; then
+    if curl -s --head https://www.google.com | grep "200 OK" > /dev/null; then
         echo "Internet is connected."
     else
         echo "No internet connection."
